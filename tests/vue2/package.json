@@ -1,0 +1,8 @@
+{
+  "name": "test-element-ui-vue2",
+  "private": true,
+  "devDependencies": {
+    "element-ui": "^2.15.14",
+    "vue": "^2.7.16"
+  }
+}
